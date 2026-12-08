@@ -1,263 +1,70 @@
 
-<div align="center">
-
-<img src="./orbit.svg" width="100%" alt="Satya Sai Kumar - Data and AI"/>
-
-<br/>
-
-<a href="https://linkedin.com/in/nsatyasai">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:nsatyasaichowdary1616@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/nsatyasaichowdary1616-debugk">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-`HYDERABAD, INDIA` &nbsp; ◆ &nbsp; `DATA × AI` &nbsp; ◆ &nbsp; `OPEN TO OPPORTUNITIES`
-
-</div>
-
----
-
-<div align="center">
-
-# ◈ THE SKILL UNIVERSE ◈
-
-`SELECTED TECHNOLOGIES`
-
-</div>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🐍 CODE
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-
-</td>
-<td align="center" width="33%">
-
-### 🧠 GENERATIVE AI
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
-
-<img src="https://img.shields.io/badge/LangGraph-6D55CC?style=for-the-badge" alt="LangGraph"/>
-
-<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge" alt="AutoGen"/>
-
-<img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge" alt="RAG"/>
-
-</td>
-<td align="center" width="33%">
-
-### 🗄️ DATABASE
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-
-<img src="https://img.shields.io/badge/SQL-CC7722?style=for-the-badge" alt="SQL"/>
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 📊 ANALYTICS
-
-<img src="https://img.shields.io/badge/Power_BI-EAB300?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-
-<img src="https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-
-</td>
-<td align="center">
-
-### ☁️ CLOUD & DEVOPS
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS"/>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-
-</td>
-<td align="center">
-
-### ⚙️ DEVELOPMENT
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-
-<img src="https://img.shields.io/badge/REST_API-334155?style=for-the-badge" alt="REST API"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# ◈ LIVE PROJECT ARCHIVE ◈
-
-`OPEN A PROJECT MODULE`
-
-</div>
-
-<details>
-<summary>🟣 <b>01 — ENTERPRISE RAG KNOWLEDGE ASSISTANT</b></summary>
-
-**STACK:** Python · LangChain · Embeddings · Vector Database · Hybrid Search
-
-- Built a retrieval workflow across 15K+ internal documents.
-- Implemented embeddings and hybrid semantic retrieval.
-- Reduced information lookup time by 75%.
-
-</details>
-
-<details>
-<summary>🔵 <b>02 — MULTI-AGENT AUDITING SYSTEM</b></summary>
-
-**STACK:** Python · AutoGen · Agentic AI
-
-- Developed a multi-agent workflow for automated auditing.
-- Applied agent-based task execution and review.
-
-</details>
-
-<details>
-<summary>🟢 <b>03 — DATA QUALITY ENGINE</b></summary>
-
-**STACK:** Python · Pandas · MySQL · ETL
-
-- Validated 120K+ raw records.
-- Identified and eliminated 14K+ malformed records.
-- Applied schema checks and source-to-target reconciliation.
-
-</details>
-
-<details>
-<summary>🟡 <b>04 — BUSINESS INTELLIGENCE CONTROL PANEL</b></summary>
-
-**STACK:** Power BI · DAX · MySQL
-
-- Built dashboards covering 12 operational KPIs.
-- Added reporting filters and drill-down analysis.
-- Saved 6+ hours of manual reporting each week.
-
-</details>
-
-<sub>These are descriptions of work completed; company-confidential code and data are not published here.</sub>
-
----
-
-<div align="center">
-
-# ◈ IMPACT SIGNALS ◈
-
-</div>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-# 120K+
-
-**ROWS VALIDATED**
-
-</td>
-<td align="center" width="33%">
-
-# 15K+
-
-**RAG DOCUMENTS**
-
-</td>
-<td align="center" width="33%">
-
-# 75%
-
-**FASTER LOOKUP**
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-# 14K+
-
-**BAD RECORDS REMOVED**
-
-</td>
-<td align="center">
-
-# 12
-
-**BI KPIs**
-
-</td>
-<td align="center">
-
-# 6+ HRS
-
-**SAVED / WEEK**
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# ◈ ACHIEVEMENTS ◈
-
-<img src="https://img.shields.io/badge/1ST_POSITION-BRAIN--O--VISION_AWS_HACKATHON-7C3AED?style=for-the-badge" alt="AWS Hackathon award"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/WINNER-METALOOP_HEALTHCARE-0891B2?style=for-the-badge" alt="Metaloop award"/>
-
-<br/>
-
-**Unity VR molecular visualization — 20+ pharmaceutical compounds**
-
-</div>
-
----
-
-<div align="center">
-
-# ◈ TRANSMISSION OPEN ◈
-
-**Have a problem worth solving? Let's connect.**
-
-<a href="https://linkedin.com/in/nsatyasai">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-</a>
-
-<a href="mailto:nsatyasaichowdary1616@gmail.com">
-<img src="https://img.shields.io/badge/SEND_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
-</a>
-
-<br/><br/>
-
-<sub>ENGINEERED BY SATYA SAI KUMAR · HYDERABAD, INDIA</sub>
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B18"/>
+      <stop offset="55%" stop-color="#151333"/>
+      <stop offset="100%" stop-color="#071C2B"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="planet">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#background)"/>
+
+  <g fill="#FFFFFF" opacity=".65">
+    <circle cx="75" cy="65" r="2"/>
+    <circle cx="320" cy="290" r="2"/>
+    <circle cx="520" cy="55" r="1.5"/>
+    <circle cx="730" cy="310" r="2"/>
+    <circle cx="1080" cy="55" r="2"/>
+    <circle cx="1130" cy="265" r="1.5"/>
+    <circle cx="650" cy="170" r="1.5"/>
+  </g>
+
+  <path d="M65 285 H1135" stroke="url(#neon)" stroke-width="1.5" opacity=".8"/>
+
+  <text x="75" y="92" fill="#22D3EE" font-family="monospace" font-size="17" letter-spacing="5">
+    DATA  /  INTELLIGENCE  /  ENGINEERING
+  </text>
+
+  <text x="72" y="163" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="49" font-weight="bold">
+    SATYA SAI KUMAR
+  </text>
+
+  <text x="76" y="208" fill="#C4B5FD" font-family="monospace" font-size="21" letter-spacing="2">
+    DATA ANALYST  ×  GENAI ENGINEER
+  </text>
+
+  <text x="76" y="248" fill="#AAB5D1" font-family="Arial, sans-serif" font-size="17">
+    Building intelligent systems from data, code and AI.
+  </text>
+
+  <g transform="translate(920 170)" fill="none" stroke="url(#neon)" filter="url(#glow)">
+    <ellipse rx="155" ry="52" transform="rotate(-28)" stroke-width="2.5"/>
+    <ellipse rx="155" ry="52" transform="rotate(32)" stroke-width="2"/>
+    <ellipse rx="135" ry="85" transform="rotate(80)" stroke-width="1.5" opacity=".7"/>
+    <circle r="46" fill="url(#planet)" stroke="none"/>
+    <circle cx="125" cy="-64" r="9" fill="#22D3EE" stroke="none"/>
+    <circle cx="-135" cy="18" r="7" fill="#A78BFA" stroke="none"/>
+    <circle cx="12" cy="94" r="6" fill="#34D399" stroke="none"/>
+  </g>
+
+  <text x="76" y="322" fill="#94A3B8" font-family="monospace" font-size="13" letter-spacing="2">
+    PYTHON  •  SQL  •  POWER BI  •  RAG  •  AGENTIC AI
+  </text>
+</svg>
